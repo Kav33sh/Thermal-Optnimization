@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metal Additive Manufacturing Simulation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Metal Additive Manufacturing Simulation</h1>
+        <p>Visualize and Optimize Thermal Deformation</p>
+    </header>
+
+    <section id="simulation">
+        <canvas id="thermalCanvas" width="500" height="500"></canvas>
+        <div class="controls">
+            <label for="orientation">Part Orientation:</label>
+            <input type="range" id="orientation" name="orientation" min="0" max="360" value="0">
+            <span id="orientationValue">0°</span>
+        </div>
+        <div class="results">
+            <h3>Thermal Deformation:</h3>
+            <p id="deformationValue">0</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Created by Kaveesh Kanagaraj | Metal AM Simulation</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
